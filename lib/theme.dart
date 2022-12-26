@@ -6,13 +6,14 @@ double defaultMargin = 30.0;
 // "0x" mengindikasi kalo kita akan menggunakan code HEX, "ff" digunakan agar opacity 100%
 Color primaryColor = Color(0xff6C5ECF);
 Color secondaryColor = Color(0xff38ABBE);
-// Color thirdColor = Color(0xffcf2f74);
 Color thirdColor = Color(0xffF0C26B);
+Color fourthColor = Color(0xffcf2f74);
 Color alertColor = Color(0xffED6363);
 Color priceColor = Color(0xff2C96F1);
 Color bgColor1 = Color(0xff1F1D2B);
 Color bgColor2 = Color(0xff2B2937);
 Color bgColor3 = Color(0xff242231);
+Color bgColor4 = Color(0xff252836);
 Color primaryTextColor = Color(0xffF1F0F2);
 Color secondaryTextColor = Color(0xff999999);
 Color subtitleColor = Color(0xff504F5E);

@@ -86,7 +86,7 @@ class SignUp extends StatelessWidget {
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
             Text(
-              'Username',
+              'User Name',
               style: primaryTextStyle.copyWith(
                 fontSize: 16,
                 fontWeight: medium,
