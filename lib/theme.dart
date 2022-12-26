@@ -4,19 +4,19 @@ import 'package:google_fonts/google_fonts.dart';
 double defaultMargin = 30.0;
 
 // "0x" mengindikasi kalo kita akan menggunakan code HEX, "ff" digunakan agar opacity 100%
-Color primaryColor = Color(0xff6C5ECF);
-Color secondaryColor = Color(0xff38ABBE);
-Color thirdColor = Color(0xffF0C26B);
-Color fourthColor = Color(0xffcf2f74);
-Color alertColor = Color(0xffED6363);
-Color priceColor = Color(0xff2C96F1);
-Color bgColor1 = Color(0xff1F1D2B);
-Color bgColor2 = Color(0xff2B2937);
-Color bgColor3 = Color(0xff242231);
-Color bgColor4 = Color(0xff252836);
-Color primaryTextColor = Color(0xffF1F0F2);
-Color secondaryTextColor = Color(0xff999999);
-Color subtitleColor = Color(0xff504F5E);
+Color primaryColor = const Color(0xff6C5ECF);
+Color secondaryColor = const Color(0xff38ABBE);
+Color thirdColor = const Color(0xffF0C26B);
+Color fourthColor = const Color(0xffcf2f74);
+Color alertColor = const Color(0xffED6363);
+Color priceColor = const Color(0xff2C96F1);
+Color bgColor1 = const Color(0xff1F1D2B);
+Color bgColor2 = const Color(0xff2B2937);
+Color bgColor3 = const Color(0xff242231);
+Color bgColor4 = const Color(0xff252836);
+Color primaryTextColor = const Color(0xffF1F0F2);
+Color secondaryTextColor = const Color(0xff999999);
+Color subtitleColor = const Color(0xff504F5E);
 
 TextStyle primaryTextStyle = GoogleFonts.poppins(color: primaryTextColor);
 TextStyle secondaryTextStyle = GoogleFonts.poppins(color: secondaryTextColor);

@@ -7,31 +7,29 @@ class SignUp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     Widget header() {
-      return Container(
-        child: Column(
-          crossAxisAlignment: CrossAxisAlignment.start,
-          children: [
-            Text(
-              'Sign Up',
-              style:
-                  primaryTextStyle.copyWith(fontSize: 24, fontWeight: semiBold),
-            ),
-            SizedBox(
-              height: 2,
-            ),
-            Text(
-              'Register and Happy Shoping',
-              // default font size flutter 14px jadi tidak perlu di tambah fonsize
-              style: subtitleTextStyle,
-            ),
-          ],
-        ),
+      return Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          Text(
+            'Sign Up',
+            style:
+                primaryTextStyle.copyWith(fontSize: 24, fontWeight: semiBold),
+          ),
+          const SizedBox(
+            height: 2,
+          ),
+          Text(
+            'Register and Happy Shoping',
+            // default font size flutter 14px jadi tidak perlu di tambah fonsize
+            style: subtitleTextStyle,
+          ),
+        ],
       );
     }
 
     Widget fullNameInput() {
       return Container(
-        margin: EdgeInsets.only(top: 50),
+        margin: const EdgeInsets.only(top: 50),
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
@@ -42,12 +40,12 @@ class SignUp extends StatelessWidget {
                 fontWeight: medium,
               ),
             ),
-            SizedBox(
+            const SizedBox(
               height: 12,
             ),
             Container(
               height: 50,
-              padding: EdgeInsets.symmetric(horizontal: 16),
+              padding: const EdgeInsets.symmetric(horizontal: 16),
               decoration: BoxDecoration(
                 color: bgColor2,
                 borderRadius: BorderRadius.circular(12),
@@ -58,8 +56,9 @@ class SignUp extends StatelessWidget {
                     Image.asset(
                       'assets/ic-profile.png',
                       width: 16,
+                      color: thirdColor,
                     ),
-                    SizedBox(
+                    const SizedBox(
                       width: 16,
                     ),
                     Expanded(
@@ -81,7 +80,7 @@ class SignUp extends StatelessWidget {
 
     Widget userNameInput() {
       return Container(
-        margin: EdgeInsets.only(top: 20),
+        margin: const EdgeInsets.only(top: 20),
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
@@ -92,12 +91,12 @@ class SignUp extends StatelessWidget {
                 fontWeight: medium,
               ),
             ),
-            SizedBox(
+            const SizedBox(
               height: 12,
             ),
             Container(
               height: 50,
-              padding: EdgeInsets.symmetric(horizontal: 16),
+              padding: const EdgeInsets.symmetric(horizontal: 16),
               decoration: BoxDecoration(
                 color: bgColor2,
                 borderRadius: BorderRadius.circular(12),
@@ -109,7 +108,7 @@ class SignUp extends StatelessWidget {
                       'assets/ic-username.png',
                       width: 16,
                     ),
-                    SizedBox(
+                    const SizedBox(
                       width: 16,
                     ),
                     Expanded(
@@ -131,7 +130,7 @@ class SignUp extends StatelessWidget {
 
     Widget emailInput() {
       return Container(
-        margin: EdgeInsets.only(top: 20),
+        margin: const EdgeInsets.only(top: 20),
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
@@ -142,12 +141,12 @@ class SignUp extends StatelessWidget {
                 fontWeight: medium,
               ),
             ),
-            SizedBox(
+            const SizedBox(
               height: 12,
             ),
             Container(
               height: 50,
-              padding: EdgeInsets.symmetric(horizontal: 16),
+              padding: const EdgeInsets.symmetric(horizontal: 16),
               decoration: BoxDecoration(
                 color: bgColor2,
                 borderRadius: BorderRadius.circular(12),
@@ -159,7 +158,7 @@ class SignUp extends StatelessWidget {
                       'assets/ic-email.png',
                       width: 16,
                     ),
-                    SizedBox(
+                    const SizedBox(
                       width: 16,
                     ),
                     Expanded(
@@ -181,7 +180,7 @@ class SignUp extends StatelessWidget {
 
     Widget passwordInput() {
       return Container(
-        margin: EdgeInsets.only(top: 20),
+        margin: const EdgeInsets.only(top: 20),
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
@@ -192,12 +191,12 @@ class SignUp extends StatelessWidget {
                 fontWeight: medium,
               ),
             ),
-            SizedBox(
+            const SizedBox(
               height: 12,
             ),
             Container(
               height: 50,
-              padding: EdgeInsets.symmetric(horizontal: 16),
+              padding: const EdgeInsets.symmetric(horizontal: 16),
               decoration: BoxDecoration(
                 color: bgColor2,
                 borderRadius: BorderRadius.circular(12),
@@ -209,7 +208,7 @@ class SignUp extends StatelessWidget {
                       'assets/ic-password.png',
                       width: 16,
                     ),
-                    SizedBox(
+                    const SizedBox(
                       width: 16,
                     ),
                     Expanded(
@@ -234,7 +233,7 @@ class SignUp extends StatelessWidget {
       return Container(
         height: 50,
         width: double.infinity,
-        margin: EdgeInsets.only(
+        margin: const EdgeInsets.only(
           top: 30,
         ),
         child: TextButton(
@@ -258,7 +257,7 @@ class SignUp extends StatelessWidget {
 
     Widget footer() {
       return Container(
-        margin: EdgeInsets.only(bottom: 30),
+        margin: const EdgeInsets.only(bottom: 30),
         child: Row(
           mainAxisAlignment: MainAxisAlignment.center,
           children: [
@@ -287,7 +286,7 @@ class SignUp extends StatelessWidget {
 
     return Scaffold(
       backgroundColor: bgColor1,
-      // resizeToAvoidBottomInset: false,
+      resizeToAvoidBottomInset: false,
       body: SafeArea(
         child: Container(
           margin: EdgeInsets.symmetric(horizontal: defaultMargin),
@@ -300,7 +299,7 @@ class SignUp extends StatelessWidget {
               emailInput(),
               passwordInput(),
               signUpButton(),
-              Spacer(),
+              const Spacer(),
               footer(),
             ],
           ),

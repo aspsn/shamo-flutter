@@ -30,9 +30,9 @@ class _MainPageState extends State<MainPage> {
 
     Widget customBottomNav() {
       return ClipRRect(
-        borderRadius: BorderRadius.vertical(top: Radius.circular(30)),
+        borderRadius: const BorderRadius.vertical(top: Radius.circular(30)),
         child: BottomAppBar(
-          shape: CircularNotchedRectangle(),
+          shape: const CircularNotchedRectangle(),
           notchMargin: 12,
           clipBehavior: Clip.antiAlias,
           child: BottomNavigationBar(
@@ -110,19 +110,15 @@ class _MainPageState extends State<MainPage> {
     Widget body() {
       switch (currentIndex) {
         case 0:
-          return HomePage();
-          break;
+          return const HomePage();
         case 1:
-          return ChatPage();
-          break;
+          return const ChatPage();
         case 2:
-          return WishlistPage();
-          break;
+          return const WishlistPage();
         case 3:
-          return ProfilePage();
-          break;
+          return const ProfilePage();
         default:
-          return HomePage();
+          return const HomePage();
       }
     }
 
