@@ -59,7 +59,7 @@ class ChatPage extends StatelessWidget {
                 },
                 style: TextButton.styleFrom(
                   backgroundColor: secondaryColor,
-                  padding: EdgeInsets.symmetric(
+                  padding: const EdgeInsets.symmetric(
                     horizontal: 24,
                     vertical: 10,
                   ),
@@ -90,7 +90,6 @@ class ChatPage extends StatelessWidget {
         child: ListView(
             padding: EdgeInsets.symmetric(horizontal: defaultMargin),
             children: [
-              ChatTile(),
               ChatTile(),
             ]),
       ),
