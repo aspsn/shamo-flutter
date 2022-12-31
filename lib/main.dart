@@ -1,3 +1,5 @@
+import 'package:bwashamo/pages/cart_page.dart';
+import 'package:bwashamo/pages/checkout_page.dart';
 import 'package:bwashamo/pages/detail_chat_page.dart';
 import 'package:bwashamo/pages/edit_profile_page.dart';
 import 'package:bwashamo/pages/home/main_page.dart';
@@ -23,6 +25,8 @@ class MyApp extends StatelessWidget {
         '/detail-chat': (context) => const DetailChat(),
         '/edit-profile': (context) => const EditProfilePage(),
         '/product': (context) => const ProductPage(),
+        '/cart': (context) => const CartPage(),
+        '/checkout': (context) => const CheckoutPage(),
       },
     );
   }

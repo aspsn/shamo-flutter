@@ -29,6 +29,7 @@ TextStyle subtitleTextStyle = GoogleFonts.poppins(color: subtitleColor);
 TextStyle thirdTextStyle = GoogleFonts.poppins(color: thirdColor);
 TextStyle blackTextStyle = GoogleFonts.poppins(color: blackColor);
 TextStyle purpleTextStyle = GoogleFonts.poppins(color: primaryColor);
+TextStyle alertTextStyle = GoogleFonts.poppins(color: alertColor);
 
 FontWeight light = FontWeight.w300;
 FontWeight regular = FontWeight.w400;
