@@ -11,7 +11,7 @@ class AuthService {
     String? email,
     String? password,
   }) async {
-    var url = '$baseUrl/register';
+    var url = '$baseUrl/api/register';
     var headers = {'Content-Type': 'application/json'};
     var body = jsonEncode({
       'name': name,
@@ -32,6 +32,32 @@ class AuthService {
       return user;
     } else {
       throw Exception('Gagal Register');
+    }
+  }
+
+  Future<UserModel> login({
+    String? email,
+    String? password,
+  }) async {
+    var url = '$baseUrl/api/login';
+    var headers = {'Content-Type': 'application/json'};
+    var body = jsonEncode({
+      'email': email,
+      'password': password,
+    });
+
+    var response =
+        await http.post(Uri.parse(url), headers: headers, body: body);
+
+    if (response.statusCode == 200) {
+      var data = jsonDecode(response.body)['data'];
+      UserModel user = UserModel.fromJson(data['user']);
+      // ignore: prefer_interpolation_to_compose_strings
+      user.token = 'Bearer ' + data['access_token'];
+
+      return user;
+    } else {
+      throw Exception('Gagal Login');
     }
   }
 }

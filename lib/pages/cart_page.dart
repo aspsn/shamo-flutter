@@ -7,6 +7,15 @@ class CartPage extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    PreferredSizeWidget header() {
+      return AppBar(
+        backgroundColor: bgColor1,
+        centerTitle: true,
+        title: const Text('Your Cart'),
+        elevation: 0,
+      );
+    }
+
     Widget emptyCart() {
       return Center(
         child: Column(
@@ -149,12 +158,7 @@ class CartPage extends StatelessWidget {
 
     return Scaffold(
       backgroundColor: bgColor3,
-      appBar: AppBar(
-        backgroundColor: bgColor1,
-        centerTitle: true,
-        title: const Text('Your Cart'),
-        elevation: 0,
-      ),
+      appBar: header(),
       // body: emptyCart(),
       body: content(),
       bottomNavigationBar: customButtomNav(),

@@ -13,7 +13,7 @@ class _SplashPageState extends State<SplashPage> {
   @override
   void initState() {
     Timer(
-        const Duration(seconds: 3),
+        const Duration(seconds: 1),
         // navigator digunakan untuk routing atau memindahkan halaman
         () => Navigator.pushNamedAndRemoveUntil(
             context, '/sign-in', (route) => false));
