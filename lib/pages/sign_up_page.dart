@@ -60,6 +60,7 @@ class _SignUpState extends State<SignUp> {
       return Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
+          const SizedBox(height: 30),
           Text(
             'Sign Up',
             style:

@@ -52,6 +52,7 @@ class _SignInState extends State<SignIn> {
       return Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
+          const SizedBox(height: 30),
           Text(
             'Login',
             style:
