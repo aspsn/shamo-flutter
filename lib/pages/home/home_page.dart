@@ -224,7 +224,7 @@ class HomePage extends StatelessWidget {
 
     Widget newArrivals() {
       return Container(
-        margin: EdgeInsets.only(top: 14),
+        margin: const EdgeInsets.only(top: 14),
         child: Column(children: [
           ProductTile(),
           ProductTile(),

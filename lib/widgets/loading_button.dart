@@ -1,7 +1,5 @@
 import 'package:bwashamo/theme.dart';
 import 'package:flutter/material.dart';
-import 'package:flutter/src/widgets/container.dart';
-import 'package:flutter/src/widgets/framework.dart';
 
 class LoadingButton extends StatelessWidget {
   const LoadingButton({super.key});
@@ -25,7 +23,7 @@ class LoadingButton extends StatelessWidget {
         child: Row(
           mainAxisAlignment: MainAxisAlignment.center,
           children: [
-            Container(
+            SizedBox(
               width: 16,
               height: 16,
               child: CircularProgressIndicator(

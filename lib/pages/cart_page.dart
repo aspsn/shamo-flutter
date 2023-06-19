@@ -84,7 +84,7 @@ class CartPage extends StatelessWidget {
     }
 
     Widget customButtomNav() {
-      return Container(
+      return SizedBox(
         height: 180,
         child: Column(children: [
           Container(

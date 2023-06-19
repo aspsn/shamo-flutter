@@ -33,7 +33,7 @@ class _ProductPageState extends State<ProductPage> {
     Future<void> showSuccessDialog() async {
       return showDialog(
           context: context,
-          builder: (BuildContext context) => Container(
+          builder: (BuildContext context) => SizedBox(
                 width: MediaQuery.of(context).size.width - (2 * defaultMargin),
                 child: AlertDialog(
                   backgroundColor: bgColor3,
@@ -79,7 +79,7 @@ class _ProductPageState extends State<ProductPage> {
                         const SizedBox(
                           height: 20,
                         ),
-                        Container(
+                        SizedBox(
                           width: 154,
                           height: 44,
                           child: TextButton(
@@ -255,7 +255,7 @@ class _ProductPageState extends State<ProductPage> {
                           ScaffoldMessenger.of(context).showSnackBar(
                             SnackBar(
                               backgroundColor: secondaryColor,
-                              content: Text(
+                              content: const Text(
                                 'Has been added to the wishlist',
                                 textAlign: TextAlign.center,
                               ),
@@ -265,7 +265,7 @@ class _ProductPageState extends State<ProductPage> {
                           ScaffoldMessenger.of(context).showSnackBar(
                             SnackBar(
                               backgroundColor: alertColor,
-                              content: Text(
+                              content: const Text(
                                 'Has been removed from the wishlist',
                                 textAlign: TextAlign.center,
                               ),
@@ -406,7 +406,7 @@ class _ProductPageState extends State<ProductPage> {
                   width: 16,
                 ),
                 Expanded(
-                  child: Container(
+                  child: SizedBox(
                     height: 54,
                     child: TextButton(
                       onPressed: () {
