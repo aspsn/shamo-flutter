@@ -35,10 +35,7 @@ class _SignInState extends State<SignIn> {
         ScaffoldMessenger.of(context).showSnackBar(
           SnackBar(
             backgroundColor: alertColor,
-            content: const Text(
-              'Gagal Sign In',
-              textAlign: TextAlign.center,
-            ),
+            content: const Text('Gagal Sign In', textAlign: TextAlign.center),
           ),
         );
       }
@@ -55,12 +52,12 @@ class _SignInState extends State<SignIn> {
           const SizedBox(height: 30),
           Text(
             'Login',
-            style:
-                primaryTextStyle.copyWith(fontSize: 24, fontWeight: semiBold),
+            style: primaryTextStyle.copyWith(
+              fontSize: 24,
+              fontWeight: semiBold,
+            ),
           ),
-          const SizedBox(
-            height: 2,
-          ),
+          const SizedBox(height: 2),
           Text(
             'Sign In to Continue',
             // default font size flutter 14px jadi tidak perlu di tambah fonsize
@@ -83,9 +80,7 @@ class _SignInState extends State<SignIn> {
                 fontWeight: medium,
               ),
             ),
-            const SizedBox(
-              height: 12,
-            ),
+            const SizedBox(height: 12),
             Container(
               height: 50,
               padding: const EdgeInsets.symmetric(horizontal: 16),
@@ -96,20 +91,16 @@ class _SignInState extends State<SignIn> {
               child: Center(
                 child: Row(
                   children: [
-                    Image.asset(
-                      'assets/ic-email.png',
-                      width: 16,
-                    ),
-                    const SizedBox(
-                      width: 16,
-                    ),
+                    Image.asset('assets/ic-email.png', width: 16),
+                    const SizedBox(width: 16),
                     Expanded(
                       child: TextFormField(
                         style: primaryTextStyle,
                         controller: emailController,
                         decoration: InputDecoration.collapsed(
-                            hintText: 'Your Email Address',
-                            hintStyle: subtitleTextStyle),
+                          hintText: 'Your Email Address',
+                          hintStyle: subtitleTextStyle,
+                        ),
                       ),
                     ),
                   ],
@@ -134,9 +125,7 @@ class _SignInState extends State<SignIn> {
                 fontWeight: medium,
               ),
             ),
-            const SizedBox(
-              height: 12,
-            ),
+            const SizedBox(height: 12),
             Container(
               height: 50,
               padding: const EdgeInsets.symmetric(horizontal: 16),
@@ -147,21 +136,17 @@ class _SignInState extends State<SignIn> {
               child: Center(
                 child: Row(
                   children: [
-                    Image.asset(
-                      'assets/ic-password.png',
-                      width: 16,
-                    ),
-                    const SizedBox(
-                      width: 16,
-                    ),
+                    Image.asset('assets/ic-password.png', width: 16),
+                    const SizedBox(width: 16),
                     Expanded(
                       child: TextFormField(
                         style: primaryTextStyle,
                         obscureText: true,
                         controller: passwordController,
                         decoration: InputDecoration.collapsed(
-                            hintText: 'Your Password',
-                            hintStyle: subtitleTextStyle),
+                          hintText: 'Your Password',
+                          hintStyle: subtitleTextStyle,
+                        ),
                       ),
                     ),
                   ],
@@ -177,9 +162,7 @@ class _SignInState extends State<SignIn> {
       return Container(
         height: 50,
         width: double.infinity,
-        margin: const EdgeInsets.only(
-          top: 30,
-        ),
+        margin: const EdgeInsets.only(top: 30),
         child: TextButton(
           onPressed: handleSignIn,
           style: TextButton.styleFrom(
@@ -190,10 +173,7 @@ class _SignInState extends State<SignIn> {
           ),
           child: Text(
             'Sign In',
-            style: primaryTextStyle.copyWith(
-              fontSize: 16,
-              fontWeight: medium,
-            ),
+            style: primaryTextStyle.copyWith(fontSize: 16, fontWeight: medium),
           ),
         ),
       );
@@ -207,9 +187,7 @@ class _SignInState extends State<SignIn> {
           children: [
             Text(
               'Don\'t have an account? ',
-              style: subtitleTextStyle.copyWith(
-                fontSize: 12,
-              ),
+              style: subtitleTextStyle.copyWith(fontSize: 12),
             ),
             GestureDetector(
               onTap: () {
@@ -222,7 +200,7 @@ class _SignInState extends State<SignIn> {
                   fontWeight: medium,
                 ),
               ),
-            )
+            ),
           ],
         ),
       );

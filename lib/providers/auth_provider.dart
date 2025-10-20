@@ -19,7 +19,11 @@ class AuthProvider with ChangeNotifier {
   }) async {
     try {
       UserModel user = await AuthService().register(
-          name: name, username: username, email: email, password: password);
+        name: name,
+        username: username,
+        email: email,
+        password: password,
+      );
       _user = user;
       return true;
     } catch (e) {
@@ -35,8 +39,10 @@ class AuthProvider with ChangeNotifier {
     String? password,
   }) async {
     try {
-      UserModel user =
-          await AuthService().login(email: email, password: password);
+      UserModel user = await AuthService().login(
+        email: email,
+        password: password,
+      );
       _user = user;
       return true;
     } catch (e) {
